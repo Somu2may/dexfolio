@@ -8,7 +8,7 @@
   --cream: #EDE6D6;
   --muted: #A39A88;
   --gold: #C4A36A;
-  --gold-dim: #8C7344;
+  --gold-dim: #B8955E;
   --sans: "IBM Plex Sans", "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", "Courier New", monospace;
   --header-h: 64px;
@@ -311,16 +311,19 @@ section.block {
   letter-spacing: 0.06em;
 }
 
-.tag {
+.tag,
+span.tag,
+.now-list span.tag {
   display: inline-block;
   font-family: var(--mono);
-  font-size: 9px;
-  letter-spacing: 0.12em;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--bg);
-  background: var(--gold);
-  padding: 3px 7px;
-  line-height: 1;
+  color: #121212;
+  background: #D4AF6A;
+  padding: 3px 7px 2px;
+  line-height: 1.2;
   margin-left: 8px;
   vertical-align: middle;
 }
@@ -574,29 +577,49 @@ table.ledger {
 }
 .thread-card:hover { color: inherit; border-color: var(--gold-dim); }
 
-/* Contact */
-.contact-list {
-  list-style: none;
-  display: grid;
-  gap: 0;
-}
-.contact-list li {
+/* Contact icons */
+.contact-icons {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
-.contact-list .ch {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--gold-dim);
+.contact-icons .icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--cream);
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
 }
-.contact-list .val { font-size: 18px; font-weight: 400; color: var(--cream); }
-.contact-list a.val { color: var(--cream); }
-.contact-list a.val:hover { color: var(--gold); }
+.contact-icons .icon-link:hover,
+.contact-icons .icon-link:focus-visible {
+  color: var(--gold);
+  border-color: var(--gold);
+  background: #221F1A;
+}
+.contact-icons svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  display: block;
+}
+
+footer .contact-icons-sm {
+  gap: 8px;
+}
+footer .contact-icons-sm .icon-link {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+}
+footer .contact-icons-sm svg {
+  width: 18px;
+  height: 18px;
+}
 
 footer {
   margin-top: 72px;
@@ -627,7 +650,6 @@ footer {
   .gallery { grid-template-columns: repeat(3, 1fr); }
   .articles { grid-template-columns: 1fr; }
   .threads { grid-template-columns: 1fr 1fr; }
-  .contact-list li { flex-direction: row; justify-content: space-between; align-items: baseline; }
 }
 
 @media (min-width: 900px) {
