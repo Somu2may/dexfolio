@@ -1,6 +1,6 @@
 # Dexfolio
 
-Personal site for DexBlocker, Indian crypto ambassador, content creator and designer.
+Personal site for DexBlocker, Indian crypto ambassador, content creator, designer and Discord moderator.
 
 Night Desk theme. The site name is Dexfolio. A later GitHub Pages repo is likely to be named `dexfolio`.
 

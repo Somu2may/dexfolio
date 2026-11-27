@@ -179,6 +179,11 @@ header nav a:hover { color: var(--gold); }
   text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 14px;
+  line-height: 1.7;
+}
+.label .nobr { white-space: nowrap; }
+@media (max-width: 719px) {
+  .label { letter-spacing: 0.1em; }
 }
 h1 {
   font-weight: 300;
