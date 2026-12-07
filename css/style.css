@@ -795,6 +795,7 @@ footer {
 @media (min-width: 1100px) {
   .practice { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(4, 1fr); }
-  .gallery.videos { grid-template-columns: repeat(3, 1fr); }
+  .gallery.videos,
+  .gallery.memes { grid-template-columns: repeat(3, 1fr); }
   .articles { grid-template-columns: repeat(3, 1fr); }
 }
