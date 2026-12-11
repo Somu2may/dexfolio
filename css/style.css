@@ -799,3 +799,28 @@ footer {
   .gallery.memes { grid-template-columns: repeat(3, 1fr); }
   .articles { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* Brand Kit tab (always visible in the header bar) */
+.kit-tab {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--gold-dim);
+  padding: 9px 12px;
+  white-space: nowrap;
+}
+.kit-tab:hover,
+.kit-tab.is-current { background: var(--gold); color: #121212; border-color: var(--gold); }
+@media (min-width: 900px) {
+  header nav { margin-left: auto; }
+  .kit-tab { margin-left: 26px; }
+}
+
+@media (max-width: 400px) {
+  .brand-label { display: none; }
+}
