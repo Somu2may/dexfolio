@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Brand Kit / DexBlocker / Dexfolio</title>
   <meta name="description" content="The DexBlocker brand kit. Logo files, character and poses, colours, fonts, templates, tone of voice and a short media kit, all free to download.">
-  <meta name="theme-color" content="#141311">
+  <meta name="theme-color" content="#F3F2EE">
   <meta name="author" content="DexBlocker">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://somu2may.github.io/dexfolio/brand/">
@@ -25,9 +25,9 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261212a">
-  <link rel="stylesheet" href="../css/brand.css?v=20261212a">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=20261223a">
+  <link rel="stylesheet" href="../css/brand.css?v=20261223a">
 </head>
 <body class="brand-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -35,25 +35,44 @@
   <header>
     <div class="wrap bar">
       <a class="brand" href="../" aria-label="Dexfolio home">
-        <img src="../assets/logo-dxb.svg" alt="DXB" width="108" height="50">
+        <svg class="star-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#0E0E0E" d="M12 0c.7 6.6 5.4 11.3 12 12-6.6.7-11.3 5.4-12 12-.7-6.6-5.4-11.3-12-12C6.6 11.3 11.3 6.6 12 0z"/></svg>
+        <img src="../assets/brand/logo/dxb-logo-black-nobg.svg" alt="DXB" width="131" height="60">
         <span class="brand-label">Dexfolio</span>
       </a>
-      <nav id="site-nav">
-        <a href="../#about">About</a>
-        <a href="../#journey">Journey</a>
+      <nav id="site-nav" aria-label="Main">
+        <a href="../#top">Home</a>
         <a href="../#work">Work</a>
+        <a href="../#journey">Ledger</a>
         <a href="../#tools">Tools</a>
-        <a href="../#contact">Contact</a>
+        <a href="./" aria-current="page">Brand Kit</a>
+        <a class="pill pill-dark nav-cta" href="../#contact">Let's Work <span class="arr" aria-hidden="true">&rarr;</span></a>
       </nav>
-      <a class="kit-tab is-current" href="./" aria-current="page">Brand Kit</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="bar-right">
+        <a class="pill pill-dark head-cta" href="../#contact">Let's Work <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="kit-tab is-current" href="./" aria-current="page">Brand Kit</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="kit-hero wrap">
+      <div class="orbits" aria-hidden="true">
+        <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <g class="orbit-spin" fill="none" stroke="#0E0E0E" stroke-opacity="0.26" stroke-width="1">
+            <ellipse cx="1000" cy="260" rx="560" ry="200" transform="rotate(-14 1000 260)"/>
+            <ellipse cx="1000" cy="260" rx="420" ry="280" transform="rotate(18 1000 260)" stroke-opacity="0.16"/>
+          </g>
+          <g fill="#0E0E0E">
+            <path class="orbit-star" d="M1240 90c.8 8 6.8 14 14.8 14.8-8 .8-14 6.8-14.8 14.8-.8-8-6.8-14-14.8-14.8 8-.8 14-6.8 14.8-14.8z"/>
+            <path class="orbit-star d2" d="M700 420c.4 4 3.4 7 7.4 7.4-4 .4-7 3.4-7.4 7.4-.4-4-3.4-7-7.4-7.4 4-.4 7-3.4 7.4-7.4z"/>
+            <circle cx="1180" cy="440" r="2.5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="kit-moon" aria-hidden="true"><div class="float-moon"><img src="../assets/mono/moon.webp" alt="" width="640" height="640" decoding="async"></div></div>
       <a class="back" href="../">Back to the portfolio</a>
       <p class="label">Dexfolio / Brand Kit</p>
       <h1>Brand Kit</h1>
@@ -193,41 +212,35 @@
         <p>Tap a colour to copy its HEX</p>
       </div>
       <div class="colors">
-          <button class="color" type="button" data-hex="#141311" aria-label="Copy #141311">
-            <span class="chip" style="background:#141311"></span>
-            <span class="cname">Background</span>
-            <span class="hex">#141311</span>
-            <span class="cuse">Page background and dark fills.</span>
+          <button class="color" type="button" data-hex="#F3F2EE" aria-label="Copy #F3F2EE">
+            <span class="chip" style="background:#F3F2EE"></span>
+            <span class="cname">Off-white</span>
+            <span class="hex">#F3F2EE</span>
+            <span class="cuse">Page background.</span>
           </button>
-          <button class="color" type="button" data-hex="#1C1A17" aria-label="Copy #1C1A17">
-            <span class="chip" style="background:#1C1A17"></span>
-            <span class="cname">Panel</span>
-            <span class="hex">#1C1A17</span>
-            <span class="cuse">Cards, banners and raised areas.</span>
+          <button class="color" type="button" data-hex="#EAE8E2" aria-label="Copy #EAE8E2">
+            <span class="chip" style="background:#EAE8E2"></span>
+            <span class="cname">Surface</span>
+            <span class="hex">#EAE8E2</span>
+            <span class="cuse">Soft panels and highlighted rows.</span>
           </button>
-          <button class="color" type="button" data-hex="#3A362F" aria-label="Copy #3A362F">
-            <span class="chip" style="background:#3A362F"></span>
+          <button class="color" type="button" data-hex="#D6D3CB" aria-label="Copy #D6D3CB">
+            <span class="chip" style="background:#D6D3CB"></span>
             <span class="cname">Line</span>
-            <span class="hex">#3A362F</span>
-            <span class="cuse">Borders, dividers and placeholder outlines.</span>
+            <span class="hex">#D6D3CB</span>
+            <span class="cuse">Thin borders and dividers.</span>
           </button>
-          <button class="color" type="button" data-hex="#EDE6D6" aria-label="Copy #EDE6D6">
-            <span class="chip" style="background:#EDE6D6"></span>
-            <span class="cname">Cream</span>
-            <span class="hex">#EDE6D6</span>
-            <span class="cuse">Main text and the logo on dark.</span>
-          </button>
-          <button class="color" type="button" data-hex="#A39A88" aria-label="Copy #A39A88">
-            <span class="chip" style="background:#A39A88"></span>
+          <button class="color" type="button" data-hex="#5C5C5C" aria-label="Copy #5C5C5C">
+            <span class="chip" style="background:#5C5C5C"></span>
             <span class="cname">Muted</span>
-            <span class="hex">#A39A88</span>
-            <span class="cuse">Captions, handles and secondary text.</span>
+            <span class="hex">#5C5C5C</span>
+            <span class="cuse">Captions, labels and secondary text.</span>
           </button>
-          <button class="color" type="button" data-hex="#C4A36A" aria-label="Copy #C4A36A">
-            <span class="chip" style="background:#C4A36A"></span>
-            <span class="cname">Gold</span>
-            <span class="hex">#C4A36A</span>
-            <span class="cuse">Accent lines, labels and links. Use a little.</span>
+          <button class="color" type="button" data-hex="#0E0E0E" aria-label="Copy #0E0E0E">
+            <span class="chip" style="background:#0E0E0E"></span>
+            <span class="cname">Ink</span>
+            <span class="hex">#0E0E0E</span>
+            <span class="cuse">Headlines, text, buttons and the logo.</span>
           </button>
       </div>
       <p class="copy-note" role="status" aria-live="polite"></p>
@@ -236,14 +249,22 @@
     <section class="block wrap" id="fonts">
       <div class="section-head">
         <h2>Fonts</h2>
-        <p>Two free Google Fonts</p>
+        <p>Three free Google Fonts</p>
       </div>
       <div class="fonts">
+        <article class="font-card">
+          <span class="kind">Big headlines</span>
+          <h3 class="f-display">Unbounded</h3>
+          <p class="sample-big display">No noise. Just work.</p>
+          <p class="sample">ExtraBold 800 and Black 900 in capitals for headlines and section titles. Bold 700 for card titles.</p>
+          <div class="weights f-display"><span style="font-weight:700">Bold 700</span><span style="font-weight:800">ExtraBold 800</span><span style="font-weight:900">Black 900</span></div>
+          <a class="go" href="https://fonts.google.com/specimen/Unbounded" target="_blank" rel="noopener noreferrer">Get Unbounded</a>
+        </article>
         <article class="font-card">
           <span class="kind">Headings and body</span>
           <h3 class="f-sans">IBM Plex Sans</h3>
           <p class="sample-big f-sans light">Clear threads, clean visuals.</p>
-          <p class="sample f-sans">Light 300 for big titles. Regular 400 for body text. Medium 500 for section headings and card titles.</p>
+          <p class="sample f-sans">Regular 400 for body text. Medium 500 and SemiBold 600 for card titles and emphasis.</p>
           <div class="weights f-sans"><span style="font-weight:300">Light 300</span><span style="font-weight:400">Regular 400</span><span style="font-weight:500">Medium 500</span><span style="font-weight:600">SemiBold 600</span></div>
           <a class="go" href="https://fonts.google.com/specimen/IBM+Plex+Sans" target="_blank" rel="noopener noreferrer">Get IBM Plex Sans</a>
         </article>
@@ -387,7 +408,7 @@
     <span>DexBlocker / Dexfolio</span>
   </footer>
 
-  <script src="../js/main.js?v=20261212a"></script>
-  <script src="../js/brand.js?v=20261212a"></script>
+  <script src="../js/main.js?v=20261223a"></script>
+  <script src="../js/brand.js?v=20261223a"></script>
 </body>
 </html>
